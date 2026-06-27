@@ -8,20 +8,20 @@ Challenge name
 
 1) let's visit the website
 
-it's a very simple page so let's test the functionality of the web page by clicking 'Open' button to see what will happen
+- it's a very simple page so let's test the functionality of the web page by clicking 'Open' button to see what will happen
 ![visit page](images/3.png)
 
-looks like LFI at first glance so let's test that first
+- looks like LFI at first glance so let's test that first
 ![visit page](images/4.png)
 
-a simple payload got blocked
+- a simple payload got blocked
 in challenge they mentioned '/secret/' that we are not supposed to see
 ![visit page](images/5.png)
 
-now we got 2 hints 1st it has legacy compatibility and 2nd the file location
+- now we got 2 hints 1st it has legacy compatibility and 2nd the file location
 ![visit page](images/6.png)
 
-when we visited file loaction at /docs/legacy.html we got 2 more hints 1st &legacy=1  maybe a parameter and it accepts UTF-7 encoding for legacy decoding
+-when we visited file loaction at /docs/legacy.html we got 2 more hints 1st &legacy=1  maybe a parameter and it accepts UTF-7 encoding for legacy decoding
 ![visit page](images/7.png)
 
 <hr/>
