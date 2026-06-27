@@ -36,7 +36,8 @@ Challenge name
     - To represent non-ASCII Unicode characters, the encoder "shifts" into a special mode. This mode begins with a plus sign (`+`). The following characters are then encoded in a modified Base64 format, representing UTF-16 code units. This block of modified Base64 ends when a character not in the Base64 set is encountered. A hyphen (`-`) is often used as a specific delimiter to mark the end of the shifted sequence.
 
 **source: chatGPT**
-    - The start of these blocks of modified Base64-encoded UTF-16 is indicated by a + sign. The end is indicated by any character not in the modified Base64 set. If the character after the modified Base64 is a - (ASCII hyphen-minus) then it is consumed by the decoder and decoding resumes with the next character. Otherwise decoding resumes with the character after the Base64.
+
+  - The start of these blocks of modified Base64-encoded UTF-16 is indicated by a + sign. The end is indicated by any character not in the modified Base64 set. If the character after the modified Base64 is a - (ASCII hyphen-minus) then it is consumed by the decoder and decoding resumes with the next character. Otherwise decoding resumes with the character after the Base64.
 
 **source: wikipedia**
     - this site provided info: https://www.fileformat.info/info/unicode/char/002f/index.htm
