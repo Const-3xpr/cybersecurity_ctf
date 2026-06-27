@@ -16,9 +16,9 @@ Challenge name
 ![visit page](images/4.png)
 
     - a simple payload got blocked
-    - in challenge they mentioned '/secret/' that we are not supposed to see
 ![visit page](images/5.png)
 
+    - in challenge they mentioned '/secret/' that we are not supposed to see
     - now we got 2 hints 1st it has legacy compatibility and 2nd the file location
 ![visit page](images/6.png)
 
@@ -34,6 +34,7 @@ Challenge name
 2) let's research about UTF-7
 
     - To represent non-ASCII Unicode characters, the encoder "shifts" into a special mode. This mode begins with a plus sign (`+`). The following characters are then encoded in a modified Base64 format, representing UTF-16 code units. This block of modified Base64 ends when a character not in the Base64 set is encountered. A hyphen (`-`) is often used as a specific delimiter to mark the end of the shifted sequence.
+
 **source: chatGPT**
     - The start of these blocks of modified Base64-encoded UTF-16 is indicated by a + sign. The end is indicated by any character not in the modified Base64 set. If the character after the modified Base64 is a - (ASCII hyphen-minus) then it is consumed by the decoder and decoding resumes with the next character. Otherwise decoding resumes with the character after the Base64.
 
