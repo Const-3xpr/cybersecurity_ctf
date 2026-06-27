@@ -4,7 +4,7 @@
 Challenge name
 ![visit page](images/2.png)
 
-###Step-1
+### Step-1
 
 1) let's visit the website
 
@@ -26,9 +26,9 @@ when we visited file loaction at /docs/legacy.html we got 2 more hints 1st &lega
 
 <hr/>
 
-![visit page](images/8.png)
+### Step-2
 
-###Step-2
+![visit page](images/8.png)
 
 2) let's research about UTF-7
 
@@ -49,5 +49,6 @@ special mode or shift mode and for ```.```
 ```+AC4-```
 so:
 ```+AC4-+AC4-+AC8-secret+AC8-flag.txt```
+
 many ctf put their flag in flag.txt and don't forget URL encode the payload and put legacy=1 parameter otherwise it won't work
 ![visit page](images/10.png)
