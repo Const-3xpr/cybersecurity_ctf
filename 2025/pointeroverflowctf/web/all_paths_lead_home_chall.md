@@ -1,2 +1,2 @@
-![visit page](assets/images/2025/pointeroverflowctf/web/1.png)
+![visit page](images/1.png)
 let's visit the website
