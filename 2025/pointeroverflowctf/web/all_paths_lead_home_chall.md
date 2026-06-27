@@ -9,7 +9,7 @@ Challenge name
 
 1) let's visit the website
 
- - it's a very simple page so let's test the functionality of the web page by clicking 'Open' button to see what will happen
+  - it's a very simple page so let's test the functionality of the web page by clicking 'Open' button to see what will happen
 ![visit page](images/3.png)
 
  - looks like LFI at first glance so let's test that first
