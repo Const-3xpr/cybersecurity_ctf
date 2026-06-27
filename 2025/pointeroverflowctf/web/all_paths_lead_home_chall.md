@@ -5,6 +5,7 @@ Challenge name
 ![visit page](images/2.png)
 
 ###Step-1
+
 1) let's visit the website
 
 it's a very simple page so let's test the functionality of the web page by clicking 'Open' button to see what will happen
@@ -28,6 +29,7 @@ when we visited file loaction at /docs/legacy.html we got 2 more hints 1st &lega
 ![visit page](images/8.png)
 
 ###Step-2
+
 2) let's research about UTF-7
 
 To represent non-ASCII Unicode characters, the encoder "shifts" into a special mode. This mode begins with a plus sign (`+`). The following characters are then encoded in a modified Base64 format, representing UTF-16 code units. This block of modified Base64 ends when a character not in the Base64 set is encountered. A hyphen (`-`) is often used as a specific delimiter to mark the end of the shifted sequence.
