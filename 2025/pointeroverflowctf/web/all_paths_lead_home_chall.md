@@ -20,13 +20,16 @@ now we got 2 hints 1st it has legacy compatibility and 2nd the file location
 when we visited file loaction at /docs/legacy.html we got 2 more hints 1st &legacy=1  maybe a parameter and it accepts UTF-7 encoding for legacy decoding
 ![visit page](images/7.png)
 <br>
+<hr/>
 2) let's research about UTF-7
-To represent non-ASCII Unicode characters, the encoder "shifts" into a special mode. This mode begins with a plus sign (+). The following characters are then encoded in a modified Base64 format, representing UTF-16 code units. This block of modified Base64 ends when a character not in the Base64 set is encountered. A hyphen (-) is often used as a specific delimiter to mark the end of the shifted sequence.
+To represent non-ASCII Unicode characters, the encoder "shifts" into a special mode. This mode begins with a plus sign (`+`). The following characters are then encoded in a modified Base64 format, representing UTF-16 code units. This block of modified Base64 ends when a character not in the Base64 set is encountered. A hyphen (`-`) is often used as a specific delimiter to mark the end of the shifted sequence.
 <br>
 source: chatGPT
-The start of these blocks of modified Base64-encoded UTF-16 is indicated by a + sign. The end is indicated by any character not in the modified Base64 set. If the character after the modified Base64 is a - (ASCII hyphen-minus) then it is consumed by the decoder and decoding resumes with the next character. Otherwise decoding resumes with the character after the Base64.
+<br>
+The start of these blocks of modified Base64-encoded UTF-16 is indicated by a + sign. The end is indicated by any character not in the modified Base64 set. If the character after the modified Base64 is a `-` (ASCII hyphen-minus) then it is consumed by the decoder and decoding resumes with the next character. Otherwise decoding resumes with the character after the Base64.
 <br>
 source: wikipedia
+<br>
 ![visit page](images/8.png)
 <br>
 this site provided info: https://www.fileformat.info/info/unicode/char/002f/index.htm
