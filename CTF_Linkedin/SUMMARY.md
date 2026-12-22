@@ -19,6 +19,7 @@
         * [🔵 Behind the curtain](ctf/2026/metactf/web/behind-the-curtain.md)
     * [🟡 Hacksmarter](ctf/2026/hacksmarter/README.md)
       * [🟢 New\_Hire](ctf/2026/hacksmarter/new_hire.md)
+      * [🟢 Welcome](ctf/2026/hacksmarter/welcome.md)
 * [⭐ Tools](tools.md)
 * [⭐ Host Discovery techniques](host-discovery-techniques/README.md)
   * [🔴 ARP ping scan](host-discovery-techniques/arp-ping-scan.md)
