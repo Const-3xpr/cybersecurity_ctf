@@ -130,3 +130,7 @@ I am already running plugin detection because it takes lot of time to complete
 <figure><img src="../../../.gitbook/assets/image (350).png" alt=""><figcaption></figcaption></figure>
 
 got the vulnerability
+
+and also got bruteforce login
+
+<figure><img src="../../../.gitbook/assets/image (351).png" alt=""><figcaption></figcaption></figure>
